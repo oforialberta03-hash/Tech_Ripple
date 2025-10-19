@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TechRipple — Ideas that ripple</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">TechRipple</a>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#projects">Projects</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="cta-desktop" class="btn btn-ghost">Get Started</button>
+      <button id="mobile-menu-toggle" class="hamburger" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile nav (toggled) -->
+  <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#projects">Projects</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+      <button id="cta-mobile" class="btn btn-primary">Get Started</button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Welcome to <span>TechRipple</span></h1>
+    <p>Your gateway to smart tech insights and innovation.</p>
+    <button class="cta">Get Started</button>
+  </div>
+  <div class="ripple-bg"></div>
+</section>
+<!-- Subjects Available Section -->
+<section class="subjects">
+  <h2>Subjects Available</h2>
+  <p class="subtitle">Explore the core areas of technology you can learn and master with TechRipple.</p>
+
+  <div class="subjects-container">
+    <div class="subject-card">
+      <h3>Web Development</h3>
+      <p>Learn to build responsive, modern websites using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="subject-card">
+      <h3>Data Science</h3>
+      <p>Dive into data analysis, visualization, and machine learning to uncover insights.</p>
+    </div>
+
+    <div class="subject-card">
+      <h3>Cybersecurity</h3>
+      <p>Understand how to protect systems, networks, and data from digital threats.</p>
+    </div>
+
+    <div class="subject-card">
+      <h3>UI/UX Design</h3>
+      <p>Create user-friendly and visually appealing digital experiences.</p>
+    </div>
+
+    <div class="subject-card">
+      <h3>Cloud Computing</h3>
+      <p>Explore scalable solutions and learn how to deploy applications in the cloud.</p>
+    </div>
+
+    <div class="subject-card">
+      <h3>Artificial Intelligence</h3>
+      <p>Learn how AI and automation are shaping the future of technology.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FEATURES -->
+    <section id="features" class="section container">
+      <h2 class="section-title">What we do</h2>
+      <p class="section-sub">Tools, tutorials and solutions for frontend developers and startups.</p>
+
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>Open Source Tools</h3>
+          <p>Lightweight libraries and utilities to speed up development.</p>
+        </article>
+
+        <article class="card">
+          <h3>Hands-on Tutorials</h3>
+          <p>Step-by-step guides that get you shipping features fast.</p>
+        </article>
+
+        <article class="card">
+          <h3>Consulting</h3>
+          <p>Architecture and frontend optimizations for growing products.</p>
+        </article>
+
+        <article class="card">
+          <h3>Community</h3>
+          <p>Meetups, articles and open discussions — learning together.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="grid grid-3">
+          <div class="project-card">
+            <h4>Ripple UI</h4>
+            <p>Small CSS component library for fast prototypes.</p>
+            <a class="link" href="#">Explore →</a>
+          </div>
+          <div class="project-card">
+            <h4>DeployBot</h4>
+            <p>Automation scripts for quick staging deployments.</p>
+            <a class="link" href="#">Explore →</a>
+          </div>
+          <div class="project-card">
+            <h4>Pulse</h4>
+            <p>Real-time status dashboard example built with websockets.</p>
+            <a class="link" href="#">Explore →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG PREVIEW -->
+    <section id="blog" class="section container">
+      <h2 class="section-title">Latest from the blog</h2>
+      <div class="grid grid-3">
+        <article class="post-card">
+          <h4>Improve bundle size in 5 steps</h4>
+          <p>Practical tips to shrink your app and speed-up first load.</p>
+          <a class="link" href="#">Read →</a>
+        </article>
+
+        <article class="post-card">
+          <h4>Accessible forms — a checklist</h4>
+          <p>Small checks that make your forms usable for everyone.</p>
+          <a class="link" href="#">Read →</a>
+        </article>
+
+        <article class="post-card">
+          <h4>Micro frontends — when it makes sense</h4>
+          <p>Guidelines and pitfalls from real-world teams.</p>
+          <a class="link" href="#">Read →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt container">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-sub">Interested in working together or want to say hi? Drop a note.</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required />
+        </label>
+
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required />
+        </label>
+
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </div>
+
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> TechRipple — Ideas that ripple. Built by Albie</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
